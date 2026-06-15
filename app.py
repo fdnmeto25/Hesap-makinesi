@@ -1,5 +1,5 @@
 # Hesap-makinesi
-Basit hesap makinesi 
+#Basit hesap makinesi 
 import streamlit as st
 
 st.title("Metehan'ın Hesap Makinesi")
